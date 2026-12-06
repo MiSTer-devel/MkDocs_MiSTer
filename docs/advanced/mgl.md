@@ -13,7 +13,7 @@ Example MGL files:
 ```xml
 <mistergamedescription>
 	<rbf>_console/snes</rbf>
-	<file delay="2" type="f" index="0" path="puzzles/dummy.sfc"/>
+	<file delay="2" type="f" index="1" path="puzzles/dummy.sfc"/>
 </mistergamedescription>
 ```
 
@@ -79,7 +79,7 @@ Some MGL arguments for common cores:
 | Atari 5200          | _Console/Atari5200    | 1     | 1       | s    |
 | Atari Lynx          | _Console/AtariLynx    | 1     | 1       | f    |
 | Commodore 64        | _Computer/C64         | 1     | 1       | f    |
-| Famicom Disk System | _Console/NES          | 2     | 1       | f    |
+| Famicom Disk System | _Console/NES          | 2     | 0       | f    |
 | Game Boy (Color)    | _Console/Gameboy      | 2     | 1       | f    |
 | Game Boy Advance    | _Console/GBA          | 2     | 1       | f    |
 | Game Gear           | _Console/SMS          | 1     | 2       | f    |
