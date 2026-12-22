@@ -91,8 +91,25 @@ The lightgun needs to be calibrated in each core:
 * This setting needs to match the player number your lightgun is currently assigned within the core. See [Default Joystick Player Assignment Method](#default-joystick-player-assignment-method)
 * Some systems had their lightguns connect to player 2, eg NES, SNES, Genesis. Many games from these systems will also work with the lightgun assigned as player 1 (Joy1), however some require a normal controller as player 1 and the lightgun as player 2 (Joy2). 
 
+### Wiimote Settings
+
+Per default, the data from the Wiimote is filtered and Gyroscope data is used during Ir Tracking loss,
+when a Wii MotionPlus is found.
+
+To calibrate the Gyroscope, the Wiimote must be placed flat down on a stable surface. Wait for the Info message.
+Test the function of the Gyroscope by obscuring the Ir sensor with one hand.
+
+The Gyroscope can be disabled in case an "off-screen pose" has to be achievable quickly.
+
+`wiimote_gyro` - Deactivate the Gyroscope by setting this to `0`. Default is `1`
+`wiimote_gyro_timeout` - Amount of milliseconds for keeping motion alive after Ir tracking loss. Default is `5000`
+
+The filter removes Jitter but has the potential of introducing 8ms of lag.
+
+`wiimote_filter` - Set to `0` to disable Jitter removal filter. Default is `1`
 
 ### PSX Lightgun Mapping
+
 | Guncon    | Justifier   | Mapping               |
 | --------- | ------------| --------------------- |
 | Trigger   | Trigger     | O (Gun Fire:Negcon A) |
@@ -131,6 +148,7 @@ The lightgun needs to be calibrated in each core:
     * Zapper Trigger: Joystick
 
 ### Genesis / Sega CD Lightgun Mapping
+
 | Menacer      | Justifier | Mapping |
 | ------------ | --------- | ------- |
 | Trigger      | Trigger   | A       |
